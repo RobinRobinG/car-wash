@@ -4,9 +4,9 @@ import './current-weather.scss'
 import { fromUnixTime, format } from 'date-fns'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
-  faThermometerHalf,
+  faTemperatureHalf,
   faWind,
-  faTint,
+  faDroplet,
   faEye,
   faSun,
   faMoon
@@ -64,7 +64,7 @@ const CurrentWeather = ({ currentWeatherData, fiveDayWeatherData }) => {
       label: 'Feels like',
       data: Math.floor(feels_like),
       unit: '°',
-      icon: faThermometerHalf
+      icon: faTemperatureHalf
     },
     {
       label: 'Wind',
@@ -76,7 +76,7 @@ const CurrentWeather = ({ currentWeatherData, fiveDayWeatherData }) => {
       label: 'Humidity',
       data: humidity,
       unit: '%',
-      icon: faTint
+      icon: faDroplet
     },
     {
       label: 'Visibility',
