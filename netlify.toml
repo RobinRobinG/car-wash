@@ -1,0 +1,3 @@
+[build.environment]
+  # Gatsby 5 needs Node 18+. This overrides the Node version set in the Netlify UI.
+  NODE_VERSION = "22"
